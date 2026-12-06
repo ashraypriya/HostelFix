@@ -1,0 +1,82 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#F4F7FC"
+    android:padding="24dp">
+
+    <!-- App Branding -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="HOSTELFIX"
+        android:textSize="40sp"
+        android:fontFamily="sans-serif"
+        android:textStyle="bold"
+        android:textColor="#3478D4"
+        android:layout_marginTop="90dp"/>
+
+    <!-- Welcome Heading -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome!"
+        android:textSize="33sp"
+        android:fontFamily="monospace"
+        android:textStyle="bold"
+        android:textColor="#00008B"
+        android:layout_marginTop="45dp"/>
+
+    <!-- Description -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Now your Hostel problems' solution is one click away!"
+        android:textSize="20sp"
+        android:textColor="#64748B"
+        android:fontFamily="cursive"
+        android:gravity="center"
+        android:layout_marginTop="15dp"
+        android:lineSpacingExtra="5dp"/>
+
+    <!-- Flexible Space -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- Login Button -->
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Login"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2457A7"/>
+
+    <!-- Register Button -->
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Create Account"
+        android:textSize="16sp"
+        android:textColor="#2457A7"
+        android:backgroundTint="#DCE8FA"
+        android:layout_marginTop="15dp"/>
+
+    <!-- Footer -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Making hostel life better."
+        android:textSize="12sp"
+        android:textColor="#94A3B8"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="20dp"/>
+
+</LinearLayout>

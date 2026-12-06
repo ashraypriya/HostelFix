@@ -1,0 +1,150 @@
+
+
+
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="25dp"
+        android:gravity="center_horizontal">
+
+        <!-- Back Button -->
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:text="←  Back"
+            android:textSize="15sp"
+            android:textColor="@color/primary_blue"
+            android:fontFamily="@font/poppins_semibold"
+            android:gravity="center_vertical"/>
+
+        <!-- Heading -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose your role"
+            android:textSize="27sp"
+            android:textColor="@color/text_dark"
+            android:fontFamily="@font/poppins_bold"
+            android:gravity="center"
+            android:layout_marginTop="45dp"/>
+
+        <!-- Description -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tell us how you want to use HostelFix."
+            android:textSize="14sp"
+            android:textColor="@color/text_grey"
+            android:fontFamily="@font/poppins_regular"
+            android:gravity="center"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Resident Card -->
+
+        <LinearLayout
+            android:id="@+id/cardResident"
+            android:layout_width="match_parent"
+            android:layout_height="175dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_secondary_button"
+            android:padding="18dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginTop="45dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🎓"
+                android:textSize="42sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="I'm a Resident"
+                android:textSize="19sp"
+                android:textColor="@color/dark_blue"
+                android:fontFamily="@font/poppins_bold"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Report issues and track complaints"
+                android:textSize="12sp"
+                android:textColor="@color/text_grey"
+                android:fontFamily="@font/poppins_regular"
+                android:layout_marginTop="5dp"/>
+
+        </LinearLayout>
+
+        <!-- Caretaker Card -->
+
+        <LinearLayout
+            android:id="@+id/cardCaretaker"
+            android:layout_width="match_parent"
+            android:layout_height="175dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_secondary_button"
+            android:padding="18dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🛠️"
+                android:textSize="42sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="I'm a Caretaker"
+                android:textSize="19sp"
+                android:textColor="@color/dark_blue"
+                android:fontFamily="sans"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Manage and resolve hostel issues"
+                android:textSize="12sp"
+                android:textColor="@color/text_grey"
+                android:fontFamily="sans"
+                android:layout_marginTop="5dp"/>
+
+        </LinearLayout>
+
+        <!-- Footer -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="You can continue after selecting your role."
+            android:textSize="11sp"
+            android:textColor="@color/text_grey"
+            android:fontFamily="sans"
+            android:gravity="center"
+            android:layout_marginTop="35dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
